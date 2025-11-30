@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartSync App</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Orbitron:wght@600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="app.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+          <div class="logo">SmartHouse</div>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="feature.html">Features</a></li>
+            <li><a href="app.html">SmartHouse App</a></li>
+            <li><a href="models and prices.html">Models & Prices</a></li>
+          </ul>
+        </nav>
+      </header>
+
+    <!-- HEADER -->
+    <header>
+        <h1>SmartSync App</h1>
+        <p>Control your entire home — from anywhere.</p>
+    </header>
+
+
+    <!-- PHONE MOCKUP + FEATURES -->
+    <section class="app-section">
+
+        <!-- Phone -->
+        <div class="phone">
+            <div id="phone-screen" class="screen default-screen">
+                <h2>SmartSync App</h2>
+                <p>Tap a feature →</p>
+            </div>
+        </div>
+
+        <!-- Features -->
+        <div class="app-features">
+
+            <div class="app-feature" onclick="changeScreen('clean')">
+                <img src="https://cdn-icons-png.flaticon.com/512/1046/1046857.png">
+                <h3>Cleaning Scheduler</h3>
+                <p>Set times and monitor live progress.</p>
+            </div>
+
+            <div class="app-feature" onclick="changeScreen('security')">
+                <img src="https://cdn-icons-png.flaticon.com/512/483/483361.png">
+                <h3>Security Hub</h3>
+                <p>Door locks, cameras, motion alerts.</p>
+            </div>
+
+            <div class="app-feature" onclick="changeScreen('energy')">
+                <img src="https://cdn-icons-png.flaticon.com/512/1048/1048953.png">
+                <h3>Energy & AC Controller</h3>
+                <p>Temperature, usage, and eco mode.</p>
+            </div>
+
+            <div class="app-feature" onclick="changeScreen('kitchen')">
+                <img src="https://cdn-icons-png.flaticon.com/512/706/706164.png">
+                <h3>Smart Kitchen</h3>
+                <p>Start cooking or heating from your phone.</p>
+            </div>
+
+            <div class="app-feature" onclick="changeScreen('reminders')">
+                <img src="https://cdn-icons-png.flaticon.com/512/2917/2917995.png">
+                <h3>Daily Reminders</h3>
+                <p>Your full schedule integrated.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- DOWNLOAD SECTION -->
+    <section class="download">
+        <h2>Download the SmartSync App</h2>
+        <p>Available on all devices.</p>
+
+        <div class="store-buttons">
+            <a class="store-btn ios"> App Store</a>
+            <a class="store-btn android">▶ Google Play</a>
+            <a class="store-btn windows">⊞ Windows App</a>
+        </div>
+    </section>
+
+
+    <!-- JS -->
+    <script src="app.js"></script>
+
+</body>
+</html>

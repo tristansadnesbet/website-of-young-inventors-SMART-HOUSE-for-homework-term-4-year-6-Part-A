@@ -1,0 +1,159 @@
+/* GENERAL */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #eef7fb;
+    color: #002b4f;
+}
+
+/* HEADER */
+header {
+    background: #003366;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2.4rem;
+    margin-bottom: 5px;
+}
+
+/* MAIN SECTION */
+.app-section {
+    display: flex;
+    gap: 40px;
+    padding: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* PHONE MOCKUP */
+.phone {
+    background: black;
+    width: 300px;
+    height: 540px;
+    border-radius: 40px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.screen {
+    width: 100%;
+    height: 100%;
+    border-radius: 30px;
+    padding: 20px;
+    background: white;
+    text-align: center;
+    transition: 0.4s;
+}
+
+/* DEFAULT SCREEN */
+.default-screen h2 {
+    margin-top: 120px;
+    color: #003366;
+}
+
+/* FEATURE LIST */
+.app-features {
+    max-width: 450px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.app-feature {
+    background: white;
+    padding: 18px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.app-feature:hover {
+    transform: scale(1.04);
+    background: #e3f6ff;
+}
+
+.app-feature img {
+    width: 50px;
+}
+
+/* DOWNLOAD SECTION */
+.download {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.store-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.store-btn {
+    padding: 14px 25px;
+    background: #003366;
+    color: white;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.store-btn:hover {
+    background: #00509e;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #111;
+    padding: 15px 40px;
+  }
+  
+  .logo {
+    font-size: 1.6rem;
+    color: white;
+    font-weight: bold;
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+  }
+  
+  .nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: 0.3s;
+  }
+  
+  .nav-links li a:hover {
+    color: #4db8ff;
+  }
+  
+  /* MOBILE: collapse into vertical menu */
+  @media (max-width: 700px) {
+    .navbar {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    .nav-links {
+      flex-direction: column;
+      gap: 10px;
+    }
+  }
